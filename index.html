@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EduMangalore - Explore top colleges, popular courses, and latest admission updates in Mangalore all in one place." />
+  <title>EduMangalore | Admissions, Colleges &amp; Courses in Mangalore</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+
+  <!-- Google Fonts: Outfit for display, Plus Jakarta Sans for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Main Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="#" aria-label="EduMangalore Home">
+        <svg class="logo-mark" width="40" height="40" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L2 11.5L18 20L34 11.5L18 3Z" fill="#1668F3" />
+          <path d="M30 14V23.5C30 23.5 28.5 27 18 27C7.5 27 6 23.5 6 23.5V14" stroke="#1668F3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M33 13V24" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M8 24.5C11.5 27.5 14.5 29 18 29C21.5 29 24.5 27.5 28 24.5L18 33L8 24.5Z" fill="#10B981" opacity="0.9" />
+        </svg>
+        <span class="logo-text">
+          <span class="logo-title">EduMangalore</span>
+          <span class="logo-subtitle">Admissions &bull; Colleges &bull; Courses</span>
+        </span>
+      </a>
+
+      <span class="header-divider header-divider-start" aria-hidden="true"></span>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          aria-label="Toggle navigation"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul class="site-menu" id="site-menu" popover="auto">
+          <li>
+            <a class="nav-link is-active" href="#" aria-current="page">
+              <span>Home</span>
+            </a>
+          </li>
+
+          <li class="nav-dropdown">
+            <button
+              class="dropdown-trigger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="colleges-menu"
+              popovertarget="colleges-menu"
+            >
+              <span>Colleges</span>
+              <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <ul id="colleges-menu" class="dropdown-list">
+              <li><a href="#medical-colleges">Medical &amp; Dental Colleges</a></li>
+              <li><a href="#engineering-colleges">Engineering &amp; Tech</a></li>
+              <li><a href="#management-colleges">Management &amp; MBA</a></li>
+              <li><a href="#nursing-colleges">Nursing &amp; Allied Health</a></li>
+              <li><a href="#arts-science">Arts, Science &amp; Commerce</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-dropdown">
+            <button
+              class="dropdown-trigger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="courses-menu"
+              popovertarget="courses-menu"
+            >
+              <span>Courses</span>
+              <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <ul id="courses-menu" class="dropdown-list">
+              <li><a href="#mbbs-courses">MBBS &amp; Medical</a></li>
+              <li><a href="#btech-courses">B.E. / B.Tech Programs</a></li>
+              <li><a href="#mba-courses">MBA &amp; PGDM</a></li>
+              <li><a href="#nursing-courses">B.Sc Nursing &amp; Pharma</a></li>
+            </ul>
+          </li>
+
+          <li><a class="nav-link" href="#admissions">Admissions</a></li>
+          <li><a class="nav-link" href="#scholarships">Scholarships</a></li>
+          <li><a class="nav-link" href="#student-life">Student Life</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="header-divider header-divider-end" aria-hidden="true"></span>
+
+        <button
+          class="icon-action"
+          id="header-search-btn"
+          type="button"
+          aria-label="Jump to college and course search"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5" />
+            <line x1="20" y1="20" x2="16.4" y2="16.4" />
+          </svg>
+        </button>
+
+        <button
+          class="icon-action notification-btn"
+          id="notifications-btn"
+          type="button"
+          popovertarget="notifications-panel"
+          aria-label="Admission updates and notifications"
+          aria-controls="notifications-panel"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+          </svg>
+          <span class="notify-dot" aria-hidden="true"></span>
+        </button>
+
+        <div id="notifications-panel" class="notifications-panel" popover="auto">
+          <div class="panel-header">
+            <h2>Latest Admission Alerts</h2>
+            <span class="badge-live">2026 Cycle</span>
+          </div>
+          <ul class="notification-list">
+            <li>
+              <span class="notify-tag med">Medical</span>
+              <p>NEET UG 2026 Counseling dates announced for Karnataka colleges.</p>
+              <time datetime="2026-04-18">Today</time>
+            </li>
+            <li>
+              <span class="notify-tag eng">Engineering</span>
+              <p>KCET &amp; COMEDK Round 1 registrations opening this week.</p>
+              <time datetime="2026-04-17">Yesterday</time>
+            </li>
+            <li>
+              <span class="notify-tag sch">Scholarship</span>
+              <p>Mangalore Merit Fellowship applications open for MBA &amp; MCA.</p>
+              <time datetime="2026-04-15">2 days ago</time>
+            </li>
+          </ul>
+        </div>
+
+        <button
+          class="cta-button cta-pill"
+          id="open-enquiry-btn"
+          type="button"
+          aria-haspopup="dialog"
+        >
+          <span>Enquiry Now</span>
+          <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+      <!-- Interactive Dotted MANGALORE Watermark Canvas -->
+      <div class="watermark-stage" aria-hidden="true">
+        <canvas id="watermark-canvas" class="watermark-canvas mangalore-canvas"></canvas>
+      </div>
+
+      <div class="hero-container">
+        <!-- Left Column: Eyebrow + Dynamic 3-line Headline -->
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <p class="eyebrow-text">ADMISSIONS IN MANGALORE</p>
+            <button
+              class="motion-toggle"
+              id="motion-toggle-btn"
+              type="button"
+              aria-label="Pause headline text animation"
+              title="Pause or resume dynamic headline"
+            >
+              <svg class="pause-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="4" width="4" height="16" rx="1" />
+                <rect x="14" y="4" width="4" height="16" rx="1" />
+              </svg>
+              <svg class="play-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+              <span class="visually-hidden">Pause</span>
+            </button>
+          </div>
+
+          <h1 id="hero-heading" tabindex="-1" class="hero-title">
+            <span class="title-line">Find the Right</span>
+            <span class="title-line">College &amp; Course</span>
+            <span class="title-dynamic-wrap">
+              <span class="visually-hidden">in Mangalore</span>
+              <span class="title-dynamic" id="dynamic-headline" aria-hidden="true">
+                <span class="dynamic-word is-active">in Mangalore</span>
+              </span>
+            </span>
+          </h1>
+        </div>
+
+        <!-- Center Student Portrait (Interactive Dual-State: Admission to Graduation) -->
+        <div class="hero-visual" id="hero-student-container">
+          <div class="hero-student-wrapper" id="hero-student-wrapper" role="button" tabindex="0" aria-label="Toggle student view: Admission or Graduation" title="Hover or tap to see graduation">
+            <img
+              src="assets/student-hero.png"
+              alt="Smiling college student holding MBBS Medical Admissions books and wearing headphones"
+              class="hero-student-img hero-student-primary"
+              width="896"
+              height="1200"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <img
+              src="assets/student-hero-grad.png"
+              alt="Proud graduate student in graduation cap and gown holding degree diploma"
+              class="hero-student-img hero-student-grad"
+              width="896"
+              height="1200"
+              fetchpriority="low"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <!-- Right Copy & Animated Search Bar -->
+        <div class="hero-aside">
+          <p class="hero-description">
+            Explore top <strong>colleges</strong>, popular courses, and the
+            <strong>latest admission</strong> updates &mdash; all in
+            <strong>one place</strong>.
+          </p>
+
+          <div class="search-wrapper" id="search-wrapper">
+            <form class="hero-search-form" id="hero-search-form" role="search" novalidate>
+              <label for="hero-search-input" class="visually-hidden">
+                Search colleges, courses or programs
+              </label>
+
+              <span class="search-leading-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7.5" />
+                  <line x1="20" y1="20" x2="16.4" y2="16.4" />
+                </svg>
+              </span>
+
+              <div class="search-input-field">
+                <input
+                  id="hero-search-input"
+                  class="search-input"
+                  type="search"
+                  name="q"
+                  autocomplete="off"
+                  placeholder="Search colleges, courses or programs..."
+                  aria-controls="search-suggestions"
+                  aria-expanded="false"
+                />
+                <span class="animated-placeholder" id="animated-placeholder" aria-hidden="true"></span>
+              </div>
+
+              <button class="search-submit-btn" type="submit" aria-label="Search">
+                <svg class="search-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="13 6 19 12 13 18" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="search-suggestions" id="search-suggestions" hidden>
+              <p class="suggestions-label">Popular Searches in Mangalore</p>
+              <ul class="suggestions-list" id="suggestions-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+<!-- Popular Courses Section with Horizontal Carousel & Study Desk Background -->
+    <section class="courses-section" id="courses" aria-labelledby="courses-heading">
+      <div class="courses-container">
+        <header class="courses-header">
+          <div class="courses-eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <svg class="eyebrow-cap" width="16" height="16" viewBox="0 0 24 24" fill="#1668F3" aria-hidden="true">
+              <path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3Z" />
+              <path d="M5 13.18V17.18C5 19.84 8.13 22 12 22C15.87 22 19 19.84 19 17.18V13.18L12 17L5 13.18Z" opacity="0.7" />
+            </svg>
+            <span>EXPLORE COURSES</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+          </div>
+
+          <h2 id="courses-heading" class="courses-title">
+            Popular Courses in
+            <span class="courses-highlight">
+              Mangalore
+              <svg class="title-swoosh" viewBox="0 0 210 18" fill="none" aria-hidden="true">
+                <path
+                  d="M4 13.5C58 3.5 142 2.5 206 11"
+                  stroke="#1668F3"
+                  stroke-width="3.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+          </h2>
+        </header>
+
+        <!-- Horizontal Single-Row Carousel Track -->
+        <div class="courses-carousel-wrap">
+          <button class="carousel-nav-btn carousel-prev-btn" id="courses-prev-btn" type="button" aria-label="Previous course card">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <div class="courses-scroll-track" id="courses-scroll-track" tabindex="0" role="region" aria-label="Popular courses horizontal carousel">
+            <div class="courses-grid" id="courses-stagger-grid">
+              <!-- 1. Engineering -->
+              <article class="course-card" data-theme="engineering">
+                <a class="course-card-link" href="#engineering-colleges">
+                  <span class="card-corner-glow" aria-hidden="true"></span>
+                  <div class="card-copy">
+                    <h3>Engineering</h3>
+                    <div class="card-program-tags" aria-label="Degrees offered">
+                      <span class="program-tag" style="--i: 0">B.E</span>
+                      <span class="program-tag" style="--i: 1">B.Tech</span>
+                      <span class="program-tag" style="--i: 2">M.Tech</span>
+                    </div>
+                  </div>
+                  <div class="card-media">
+                    <img
+                      class="card-bg"
+                      src="assets/bg-engineering.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="600"
+                    />
+                    <img
+                      class="card-person"
+                      src="assets/person-engineering.png"
+                      alt="Engineering student wearing a safety hard hat and holding blueprints"
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="1000"
+                    />
+                  </div>
+                  <span class="card-icon-badge" aria-hidden="true">
+                    <svg class="course-svg icon-gear" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="3.2" />
+                      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+                    </svg>
+                  </span>
+                </a>
+              </article>
+
+              <!-- 2. Medical & Health Sciences -->
+              <article class="course-card" data-theme="medical">
+                <a class="course-card-link" href="#medical-colleges">
+                  <span class="card-corner-glow" aria-hidden="true"></span>
+                  <div class="card-copy">
+                    <h3>Medical &amp; Health Sciences</h3>
+                    <div class="card-program-tags" aria-label="Degrees offered">
+                      <span class="program-tag" style="--i: 0">MBBS</span>
+                      <span class="program-tag" style="--i: 1">BDS</span>
+                      <span class="program-tag" style="--i: 2">Nursing</span>
+                      <span class="program-tag" style="--i: 3">Pharmacy</span>
+                    </div>
+                  </div>
+                  <div class="card-media">
+                    <img
+                      class="card-bg"
+                      src="assets/bg-medical.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="600"
+                    />
+                    <img
+                      class="card-person"
+                      src="assets/person-medical.png"
+                      alt="Medical student in white lab coat with stethoscope"
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="1000"
+                    />
+                  </div>
+                  <span class="card-icon-badge" aria-hidden="true">
+                    <svg class="course-svg icon-cross" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M9.5 3.5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5h5a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-5v5a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-5h-5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h5v-5Z" />
+                    </svg>
+                  </span>
+                </a>
+              </article>
+
+              <!-- 3. Management (Center Featured Card) -->
+              <article class="course-card is-featured is-center" data-theme="management">
+                <a class="course-card-link" href="#management-colleges">
+                  <span class="card-corner-glow" aria-hidden="true"></span>
+                  <div class="card-copy">
+                    <h3>Management</h3>
+                    <div class="card-program-tags" aria-label="Degrees offered">
+                      <span class="program-tag" style="--i: 0">MBA</span>
+                      <span class="program-tag" style="--i: 1">BBA</span>
+                      <span class="program-tag" style="--i: 2">PGDM</span>
+                    </div>
+                  </div>
+                  <div class="card-media">
+                    <img
+                      class="card-bg"
+                      src="assets/bg-management.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="600"
+                    />
+                    <img
+                      class="card-person"
+                      src="assets/person-management.png"
+                      alt="Management student holding a laptop on campus"
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="1000"
+                    />
+                  </div>
+                  <span class="card-icon-badge" aria-hidden="true">
+                    <svg class="course-svg icon-chart" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect class="chart-bar bar-1" x="4" y="13" width="3.5" height="7" rx="0.8" fill="currentColor" stroke="none" />
+                      <rect class="chart-bar bar-2" x="10.25" y="10" width="3.5" height="10" rx="0.8" fill="currentColor" stroke="none" />
+                      <rect class="chart-bar bar-3" x="16.5" y="6.5" width="3.5" height="13.5" rx="0.8" fill="currentColor" stroke="none" />
+                      <path class="chart-trend" d="M4 9.5L10.5 5.5L15 7.5L20 3" />
+                      <polyline class="chart-trend" points="16.5 3 20 3 20 6.5" />
+                    </svg>
+                  </span>
+                </a>
+              </article>
+
+              <!-- 4. IT & Computer Applications -->
+              <article class="course-card" data-theme="it">
+                <a class="course-card-link" href="#btech-courses">
+                  <span class="card-corner-glow" aria-hidden="true"></span>
+                  <div class="card-copy">
+                    <h3>IT &amp; Computer Applications</h3>
+                    <div class="card-program-tags" aria-label="Degrees offered">
+                      <span class="program-tag" style="--i: 0">BCA</span>
+                      <span class="program-tag" style="--i: 1">MCA</span>
+                      <span class="program-tag" style="--i: 2">B.Sc IT</span>
+                    </div>
+                  </div>
+                  <div class="card-media">
+                    <img
+                      class="card-bg"
+                      src="assets/bg-it.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="600"
+                    />
+                    <img
+                      class="card-person"
+                      src="assets/person-it.png"
+                      alt="IT student with glasses and headphones holding a laptop"
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="1000"
+                    />
+                  </div>
+                  <span class="card-icon-badge" aria-hidden="true">
+                    <svg class="course-svg icon-code" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline class="code-left" points="8 7 3 12 8 17" />
+                      <polyline class="code-right" points="16 7 21 12 16 17" />
+                      <line class="code-slash" x1="13.5" y1="5.5" x2="10.5" y2="18.5" />
+                    </svg>
+                  </span>
+                </a>
+              </article>
+
+              <!-- 5. Arts & Science -->
+              <article class="course-card" data-theme="arts">
+                <a class="course-card-link" href="#arts-science">
+                  <span class="card-corner-glow" aria-hidden="true"></span>
+                  <div class="card-copy">
+                    <h3>Arts &amp; Science</h3>
+                    <div class="card-program-tags" aria-label="Degrees offered">
+                      <span class="program-tag" style="--i: 0">B.A</span>
+                      <span class="program-tag" style="--i: 1">B.Sc</span>
+                      <span class="program-tag" style="--i: 2">B.Com</span>
+                    </div>
+                  </div>
+                  <div class="card-media">
+                    <img
+                      class="card-bg"
+                      src="assets/bg-arts.jpg"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="600"
+                    />
+                    <img
+                      class="card-person"
+                      src="assets/person-arts.png"
+                      alt="Arts and science student holding notebooks"
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="1000"
+                    />
+                  </div>
+                  <span class="card-icon-badge" aria-hidden="true">
+                    <svg class="course-svg icon-book" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path class="book-left" d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v16.5a2 2 0 0 0-2-1.5H4.5A2.5 2.5 0 0 0 2 20.5V5.5Z" />
+                      <path class="book-right" d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v16.5a2 2 0 0 1 2-1.5h5.5A2.5 2.5 0 0 1 22 20.5V5.5Z" />
+                    </svg>
+                  </span>
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-nav-btn carousel-next-btn" id="courses-next-btn" type="button" aria-label="Next course card">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+
+<!-- Admission Open for 2026 Strip Banner Section -->
+    <section class="admission-strip-section" id="admissions" aria-label="Admission Open for 2026">
+      <div class="admission-strip-container">
+        <div class="admission-strip-card">
+          <!-- Ambient Ribbon Waves Left & Right -->
+          <div class="strip-mesh-left" aria-hidden="true"></div>
+          <div class="strip-mesh-right" aria-hidden="true"></div>
+
+          <!-- Left Side: Icon Badge & Text Content -->
+          <div class="strip-left-group">
+            <div class="strip-icon-badge" aria-hidden="true">
+              <svg class="strip-badge-cap" width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3Z"/>
+                <path d="M5 13.18V17.18C5 19.39 8.13 21 12 21C15.87 21 19 19.39 19 17.18V13.18L12 17L5 13.18Z"/>
+              </svg>
+            </div>
+            <div class="strip-text-group">
+              <h3 class="strip-heading">
+                Admission Open for <span class="strip-year-highlight">2026</span>
+              </h3>
+              <p class="strip-subheading">
+                Get expert guidance and secure your seat at top colleges in Mangalore.
+              </p>
+            </div>
+          </div>
+
+          <!-- Translucent 3D Graduation Cap Watermark in Center/Right Background -->
+          <div class="strip-watermark" aria-hidden="true">
+            <svg class="strip-cap-watermark-svg" width="380" height="190" viewBox="0 0 380 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="stripCapDiamond" x1="190" y1="15" x2="190" y2="125" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25" />
+                  <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="#d8b4fe" stop-opacity="0.3" />
+                </linearGradient>
+                <linearGradient id="stripCapEdgeLeft" x1="20" y1="70" x2="190" y2="135" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333ea" stop-opacity="0.2" />
+                  <stop offset="100%" stop-color="#7e22ce" stop-opacity="0.1" />
+                </linearGradient>
+                <linearGradient id="stripCapEdgeRight" x1="190" y1="135" x2="360" y2="70" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#a855f7" stop-opacity="0.14" />
+                  <stop offset="100%" stop-color="#581c87" stop-opacity="0.22" />
+                </linearGradient>
+                <linearGradient id="stripCapSkull" x1="190" y1="105" x2="190" y2="175" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#c084fc" stop-opacity="0.16" />
+                  <stop offset="100%" stop-color="#7e22ce" stop-opacity="0.08" />
+                </linearGradient>
+              </defs>
+              <!-- Isometric Diamond Cap Top -->
+              <polygon points="190,15 360,70 190,125 20,70" fill="url(#stripCapDiamond)" stroke="#c084fc" stroke-width="1.5" stroke-opacity="0.32" />
+              <!-- Diamond Front Edges -->
+              <polygon points="20,70 190,125 190,133 20,78" fill="url(#stripCapEdgeLeft)" />
+              <polygon points="190,125 360,70 360,78 190,133" fill="url(#stripCapEdgeRight)" />
+              <!-- Skull Cap Base Underneath -->
+              <path d="M105,100 C105,100 105,158 190,172 C275,158 275,100 275,100 C275,100 190,128 105,100 Z" fill="url(#stripCapSkull)" stroke="#c084fc" stroke-width="1.2" stroke-opacity="0.22" />
+              <!-- Center Button & Hanging Tassel -->
+              <ellipse cx="190" cy="70" rx="6" ry="4" fill="#a855f7" fill-opacity="0.6" />
+              <path d="M190,70 Q280,82 320,118" stroke="#9333ea" stroke-width="2.5" stroke-opacity="0.38" fill="none" stroke-linecap="round" />
+              <!-- Tassel Fringe -->
+              <polygon points="320,118 327,148 316,148" fill="#9333ea" fill-opacity="0.48" />
+            </svg>
+          </div>
+
+          <!-- Right Side: Dark Pill Apply Now CTA -->
+          <div class="strip-right-group">
+            <button class="strip-apply-btn" id="strip-apply-now-btn" type="button" aria-haspopup="dialog">
+              <span>Apply Now</span>
+              <svg class="strip-apply-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+<!-- Featured Colleges Section: Top Colleges in Mangalore -->
+    <section class="colleges-section" id="colleges" aria-labelledby="colleges-heading">
+      <div class="colleges-container">
+        <!-- Main Row: Left Intro Column + Right Carousel Track -->
+        <div class="colleges-main-layout">
+          <!-- Left Intro Column -->
+          <div class="colleges-intro-col">
+            <div class="colleges-eyebrow">
+              <svg class="eyebrow-cap" width="18" height="18" viewBox="0 0 24 24" fill="#1668F3" aria-hidden="true">
+                <path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3Z"/>
+                <path d="M5 13.18V17.18C5 19.84 8.13 22 12 22C15.87 22 19 19.84 19 17.18V13.18L12 17L5 13.18Z" opacity="0.7"/>
+              </svg>
+              <span>FEATURED COLLEGES</span>
+            </div>
+
+            <h2 id="colleges-heading" class="colleges-title">
+              Top Colleges in<br />
+              <span class="colleges-highlight">
+                Mangalore
+                <svg class="title-swoosh-colleges" viewBox="0 0 240 24" fill="none" aria-hidden="true">
+                  <path d="M4 14C60 22 180 22 236 6" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round" />
+                </svg>
+              </span>
+            </h2>
+
+            <p class="colleges-description">
+              Explore reputed colleges, courses, facilities, and admission details &mdash; all in one place.
+            </p>
+
+            <a class="colleges-cta-btn" href="#all-colleges" id="view-all-colleges-btn">
+              <span>View All Colleges</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right Cards Column -->
+          <div class="colleges-cards-col">
+            <div class="colleges-carousel-track" id="colleges-scroll-track" tabindex="0" role="region" aria-label="Featured Colleges Carousel">
+              <!-- Card 1: Yenepoya Universitya -->
+              <article class="college-card is-active" data-index="0" style="--card-index: 1;">
+                <div class="college-card-inner">
+                  <div class="college-image-wrap">
+                    <img src="assets/college-yenepoya.jpg" alt="Yenepoya University Campus" class="college-photo" loading="lazy" />
+                    <!-- Curved cutout wave at bottom of photo -->
+                    <svg class="college-curve-cutout" viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M0,0 C120,28 280,28 400,0 L400,32 L0,32 Z" fill="#ffffff" />
+                    </svg>
+                    <span class="college-badge-popular">
+                      <span class="star-icon" aria-hidden="true">&#9733;</span> Popular
+                    </span>
+                    <button class="college-fav-btn" type="button" aria-label="Save Yenepoya University to favorites">
+                      <svg class="heart-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="college-card-body">
+                    <h3 class="college-name">Yenepoya University</h3>
+                    <div class="college-meta">
+                      <div class="college-meta-row">
+                        <svg class="meta-icon cap-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        <span>Medical &bull; Health Sciences &bull; Allied Health</span>
+                      </div>
+                      <div class="college-meta-row">
+                        <svg class="meta-icon pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                          <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Deralakatte, Mangalore</span>
+                      </div>
+                    </div>
+                    <button class="college-arrow-btn" type="button" aria-label="View Yenepoya University details">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <polyline points="12 5 19 12 12 19" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 2: NITK Surathkal -->
+              <article class="college-card" data-index="1" style="--card-index: 2;">
+                <div class="college-card-inner">
+                  <div class="college-image-wrap">
+                    <img src="assets/college-nitk.jpg" alt="NITK Surathkal Campus" class="college-photo" loading="lazy" />
+                    <svg class="college-curve-cutout" viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M0,0 C120,28 280,28 400,0 L400,32 L0,32 Z" fill="#ffffff" />
+                    </svg>
+                    <button class="college-fav-btn" type="button" aria-label="Save NITK Surathkal to favorites">
+                      <svg class="heart-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="college-card-body">
+                    <h3 class="college-name">NITK Surathkal</h3>
+                    <div class="college-meta">
+                      <div class="college-meta-row">
+                        <svg class="meta-icon cap-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        <span>Engineering &bull; Technology &bull; Research</span>
+                      </div>
+                      <div class="college-meta-row">
+                        <svg class="meta-icon pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                          <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Surathkal, Mangalore</span>
+                      </div>
+                    </div>
+                    <button class="college-arrow-btn" type="button" aria-label="View NITK Surathkal details">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <polyline points="12 5 19 12 12 19" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 3: St Aloysius College -->
+              <article class="college-card" data-index="2" style="--card-index: 3;">
+                <div class="college-card-inner">
+                  <div class="college-image-wrap">
+                    <img src="assets/college-aloysius.jpg" alt="St Aloysius College Campus" class="college-photo" loading="lazy" />
+                    <svg class="college-curve-cutout" viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M0,0 C120,28 280,28 400,0 L400,32 L0,32 Z" fill="#ffffff" />
+                    </svg>
+                    <button class="college-fav-btn" type="button" aria-label="Save St Aloysius College to favorites">
+                      <svg class="heart-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="college-card-body">
+                    <h3 class="college-name">St Aloysius College</h3>
+                    <div class="college-meta">
+                      <div class="college-meta-row">
+                        <svg class="meta-icon cap-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        <span>Arts &bull; Science &bull; Commerce &bull; Management</span>
+                      </div>
+                      <div class="college-meta-row">
+                        <svg class="meta-icon pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                          <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Mangaluru</span>
+                      </div>
+                    </div>
+                    <button class="college-arrow-btn" type="button" aria-label="View St Aloysius College details">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <polyline points="12 5 19 12 12 19" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 4: KMC Mangalore -->
+              <article class="college-card" data-index="3" style="--card-index: 4;">
+                <div class="college-card-inner">
+                  <div class="college-image-wrap">
+                    <img src="assets/college-kmc.jpg" alt="Kasturba Medical College Campus" class="college-photo" loading="lazy" />
+                    <svg class="college-curve-cutout" viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M0,0 C120,28 280,28 400,0 L400,32 L0,32 Z" fill="#ffffff" />
+                    </svg>
+                    <button class="college-fav-btn" type="button" aria-label="Save KMC Mangalore to favorites">
+                      <svg class="heart-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="college-card-body">
+                    <h3 class="college-name">KMC Mangalore</h3>
+                    <div class="college-meta">
+                      <div class="college-meta-row">
+                        <svg class="meta-icon cap-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        <span>Medical &bull; Dental &bull; Nursing &bull; Allied Health</span>
+                      </div>
+                      <div class="college-meta-row">
+                        <svg class="meta-icon pin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                          <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Light House Hill, Mangalore</span>
+                      </div>
+                    </div>
+                    <button class="college-arrow-btn" type="button" aria-label="View KMC Mangalore details">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <polyline points="12 5 19 12 12 19" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Bottom Controls: Dots & Navigation Arrows -->
+            <div class="colleges-footer-controls">
+              <div class="colleges-dots" id="colleges-dots" role="tablist" aria-label="College slides">
+                <button class="colleges-dot is-active" type="button" role="tab" aria-selected="true" aria-label="College 1" data-slide="0"></button>
+                <button class="colleges-dot" type="button" role="tab" aria-selected="false" aria-label="College 2" data-slide="1"></button>
+                <button class="colleges-dot" type="button" role="tab" aria-selected="false" aria-label="College 3" data-slide="2"></button>
+                <button class="colleges-dot" type="button" role="tab" aria-selected="false" aria-label="College 4" data-slide="3"></button>
+              </div>
+
+              <div class="colleges-nav-arrows">
+                <button class="colleges-arrow-prev" id="colleges-prev-btn" type="button" aria-label="Previous colleges">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="19" y1="12" x2="5" y2="12" />
+                    <polyline points="12 19 5 12 12 5" />
+                  </svg>
+                </button>
+                <button class="colleges-arrow-next" id="colleges-next-btn" type="button" aria-label="Next colleges">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose EduMangalore, Key Stats & Newsletter Section -->
+    <section class="why-choose-section" id="why-choose" aria-labelledby="why-choose-heading">
+      <div class="why-choose-container">
+        <!-- 1. Why Choose Us Card -->
+        <div class="why-choose-card">
+          <!-- Left Intro Column -->
+          <div class="why-intro-col">
+            <span class="why-badge">
+              <span class="why-badge-star" aria-hidden="true">&#9733;</span> Why Choose Us
+            </span>
+            <h2 id="why-choose-heading" class="why-title">
+              Why Choose<br />
+              <span class="why-title-brand">
+                EduMangalore?
+                <svg class="title-swoosh-green" viewBox="0 0 180 16" fill="none" aria-hidden="true">
+                  <path d="M4 10C50 16 130 16 176 4" stroke="#16A34A" stroke-width="3.5" stroke-linecap="round" />
+                </svg>
+              </span>
+            </h2>
+            <p class="why-description">
+              Your trusted guide for colleges, courses, and admissions in Mangalore.
+            </p>
+          </div>
+
+          <div class="why-vertical-divider" aria-hidden="true"></div>
+
+          <!-- Middle 2x2 Features Grid -->
+          <div class="why-features-grid">
+            <!-- Feature 1: Verified Information -->
+            <div class="why-feature-pill">
+              <div class="feature-icon-badge badge-green" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h3 class="feature-title">Verified Information</h3>
+                <p class="feature-sub">Accurate &amp; up-to-date details</p>
+              </div>
+            </div>
+
+            <!-- Feature 2: Wide Course Options -->
+            <div class="why-feature-pill">
+              <div class="feature-icon-badge badge-purple" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h3 class="feature-title">Wide Course Options</h3>
+                <p class="feature-sub">Across multiple streams</p>
+              </div>
+            </div>
+
+            <!-- Feature 3: Expert Guidance -->
+            <div class="why-feature-pill">
+              <div class="feature-icon-badge badge-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h3 class="feature-title">Expert Guidance</h3>
+                <p class="feature-sub">From admission to career</p>
+              </div>
+            </div>
+
+            <!-- Feature 4: Save Time & Effort -->
+            <div class="why-feature-pill">
+              <div class="feature-icon-badge badge-amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h3 class="feature-title">Save Time &amp; Effort</h3>
+                <p class="feature-sub">Find, compare &amp; apply easily</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Smiling Students on Organic Blue Backdrop -->
+          <div class="why-students-col">
+            <div class="why-backdrop-wave" aria-hidden="true"></div>
+            <img src="assets/why-choose-students.png" alt="Happy college students in Mangalore" class="why-students-img" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- 2. Key Stats Counter Strip -->
+        <div class="why-stats-strip" id="stats-counter-strip">
+          <!-- Stat 1 -->
+          <div class="stat-item">
+            <div class="stat-icon-circle stat-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="100">100+</span>
+              <span class="stat-label">Colleges</span>
+            </div>
+          </div>
+
+          <div class="stat-divider" aria-hidden="true"></div>
+
+          <!-- Stat 2 -->
+          <div class="stat-item">
+            <div class="stat-icon-circle stat-purple" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="500">500+</span>
+              <span class="stat-label">Courses</span>
+            </div>
+          </div>
+
+          <div class="stat-divider" aria-hidden="true"></div>
+
+          <!-- Stat 3 -->
+          <div class="stat-item">
+            <div class="stat-icon-circle stat-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="10000">10,000+</span>
+              <span class="stat-label">Students Guided</span>
+            </div>
+          </div>
+
+          <div class="stat-divider" aria-hidden="true"></div>
+
+          <!-- Stat 4 -->
+          <div class="stat-item">
+            <div class="stat-icon-circle stat-amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number" data-target="98">98%</span>
+              <span class="stat-label">Student Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Newsletter Subscription Banner -->
+        <div class="newsletter-banner-card">
+          <div class="newsletter-left-group">
+            <div class="newsletter-envelope-wrap" aria-hidden="true">
+              <img src="assets/newsletter-envelope.png" alt="Admission Updates Alert" class="newsletter-envelope-img" />
+            </div>
+            <div class="newsletter-text">
+              <h3 class="newsletter-title">Get the Latest Admission Updates</h3>
+              <p class="newsletter-sub">Colleges, courses, deadlines and more &mdash; straight to your inbox.</p>
+            </div>
+          </div>
+
+          <form class="newsletter-form" id="newsletter-form" action="#" method="post">
+            <div class="newsletter-input-wrap">
+              <svg class="newsletter-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <input
+                type="email"
+                name="email"
+                id="newsletter-email"
+                class="newsletter-input"
+                placeholder="Enter your email address"
+                required
+                aria-label="Email address for admission updates"
+              />
+            </div>
+            <button type="submit" class="newsletter-submit-btn" id="newsletter-submit-btn">
+              <span>Subscribe</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </form>
+          <div class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer matching exact design -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-top-container">
+      <div class="footer-columns">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-col footer-col-brand">
+          <a class="site-logo footer-logo" href="#" aria-label="EduMangalore Home">
+            <svg class="logo-mark" width="40" height="40" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L2 11.5L18 20L34 11.5L18 3Z" fill="#1668F3" />
+              <path d="M30 14V23.5C30 23.5 28.5 27 18 27C7.5 27 6 23.5 6 23.5V14" stroke="#1668F3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M33 13V24" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M8 24.5C11.5 27.5 14.5 29 18 29C21.5 29 24.5 27.5 28 24.5L18 33L8 24.5Z" fill="#10B981" opacity="0.9" />
+            </svg>
+            <span class="logo-text">
+              <span class="logo-title">EduMangalore</span>
+              <span class="logo-subtitle">Admissions &bull; Colleges &bull; Courses</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            Your complete education guide for colleges, courses, admissions, and student life in Mangalore.
+          </p>
+          <div class="footer-social-links" aria-label="Social media profiles">
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com" class="footer-social-btn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col footer-col-links">
+          <h3 class="footer-col-title">Quick Links</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#" class="footer-nav-link"><span>Home</span> <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a></li>
+            <li><a href="#featured-colleges" class="footer-nav-link"><span>Colleges</span> <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a></li>
+            <li><a href="#popular-courses" class="footer-nav-link"><span>Courses</span> <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a></li>
+            <li><a href="#admission-banner" class="footer-nav-link"><span>Admissions</span> <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a></li>
+            <li><a href="#" class="footer-nav-link"><span>Scholarships</span> <svg class="chevron-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div>
+
+        <!-- Col 3: Explore Courses -->
+        <div class="footer-col footer-col-courses">
+          <h3 class="footer-col-title">Explore Courses</h3>
+          <ul class="footer-course-list">
+            <li>
+              <a href="#popular-courses" class="footer-course-item">
+                <span class="footer-mini-badge badge-blue" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </span>
+                <span>Engineering</span>
+              </a>
+            </li>
+            <li>
+              <a href="#popular-courses" class="footer-course-item">
+                <span class="footer-mini-badge badge-blue" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                </span>
+                <span>Medical &amp; Health Sciences</span>
+              </a>
+            </li>
+            <li>
+              <a href="#popular-courses" class="footer-course-item">
+                <span class="footer-mini-badge badge-blue" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <span>Management</span>
+              </a>
+            </li>
+            <li>
+              <a href="#popular-courses" class="footer-course-item">
+                <span class="footer-mini-badge badge-blue" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </span>
+                <span>IT &amp; Computer Applications</span>
+              </a>
+            </li>
+            <li>
+              <a href="#popular-courses" class="footer-course-item">
+                <span class="footer-mini-badge badge-green" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                </span>
+                <span>Arts &amp; Science</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div>
+
+        <!-- Col 4: Support -->
+        <div class="footer-col footer-col-support">
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-support-list">
+            <li>
+              <a href="#" class="footer-support-item">
+                <svg class="support-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <span>FAQs</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" class="footer-support-item">
+                <svg class="support-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                <span>Contact Us</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-support-item">
+                <svg class="support-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Student Support</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-support-item">
+                <svg class="support-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                <span>Privacy Policy</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-support-item">
+                <svg class="support-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                <span>Terms &amp; Conditions</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div>
+
+        <!-- Col 5: Get in Touch Card -->
+        <div class="footer-col footer-col-contact">
+          <h3 class="footer-col-title">Get in Touch</h3>
+          <div class="footer-contact-card">
+            <a href="tel:+919876543210" class="contact-card-row">
+              <svg class="contact-card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+91 98765 43210</span>
+            </a>
+            <a href="mailto:hello@edumangalore.com" class="contact-card-row">
+              <svg class="contact-card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>hello@edumangalore.com</span>
+            </a>
+            <div class="contact-card-row">
+              <svg class="contact-card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Mangalore, Karnataka</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Wave with Mangalore Coastal Landmarks Illustration -->
+    <div class="footer-bottom-wave-bar" aria-label="EduMangalore Coastal Landmark Wave">
+      <div class="footer-wave-content">
+        <p class="footer-copyright">&copy; 2026 EduMangalore. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Action Buttons (WhatsApp & Back to Top) -->
+  <aside class="floating-actions" aria-label="Quick Actions">
+    <!-- Back to Top Button -->
+    <button
+      type="button"
+      class="floating-btn back-to-top-btn"
+      id="back-to-top-btn"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+
+    <!-- WhatsApp Sticky Button -->
+    <a
+      href="https://wa.me/919876543210?text=Hello%20EduMangalore%2C%20I%20would%20like%20guidance%20for%20college%20admissions%20in%20Mangalore."
+      class="floating-btn whatsapp-sticky-btn"
+      id="whatsapp-sticky-btn"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with EduMangalore Admissions on WhatsApp"
+      title="Chat with us on WhatsApp"
+    >
+      <span class="whatsapp-pulse" aria-hidden="true"></span>
+      <svg class="whatsapp-svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.301-.15-1.78-.879-2.056-.98-.275-.101-.475-.15-.675.15-.2.301-.776.98-.952 1.18-.175.2-.351.226-.652.075-.301-.151-1.27-.468-2.42-1.493-.895-.798-1.5-1.784-1.676-2.085-.175-.301-.019-.464.132-.614.135-.135.301-.351.451-.527.151-.175.201-.301.301-.501.101-.201.05-.376-.025-.527-.075-.15-.676-1.63-.926-2.232-.244-.588-.493-.508-.675-.517-.175-.01-.376-.01-.577-.01-.201 0-.527.075-.802.376s-1.053 1.028-1.053 2.508 1.078 2.91 1.229 3.11c.15.201 2.122 3.24 5.14 4.544.718.311 1.279.497 1.716.636.721.23 1.378.197 1.9.12.581-.087 1.78-.727 2.031-1.429.251-.702.251-1.304.176-1.43-.076-.125-.276-.201-.577-.351zM12.04 2C6.527 2 2.034 6.49 2.034 12c0 1.99.584 3.844 1.597 5.409L2 22l4.747-1.567A9.92 9.92 0 0 0 12.04 22c5.513 0 10.006-4.49 10.006-10S17.553 2 12.04 2zm0 18.273c-1.636 0-3.154-.486-4.428-1.32l-.317-.209-2.924.965.98-2.85-.23-.335a8.214 8.214 0 0 1-1.353-4.524c0-4.561 3.714-8.273 8.272-8.273 4.56 0 8.273 3.712 8.273 8.273 0 4.56-3.713 8.273-8.272 8.273z"/>
+      </svg>
+      <span class="whatsapp-label">Chat with us</span>
+    </a>
+  </aside>
+
+  <!-- Enquiry Modal -->
+  <dialog id="enquiry-dialog" class="enquiry-dialog" aria-labelledby="enquiry-title">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <div>
+          <p class="dialog-eyebrow">Get Direct Admissions Advice</p>
+          <h2 id="enquiry-title">Apply / Enquire Now</h2>
+        </div>
+        <button
+          class="dialog-close"
+          id="close-enquiry-btn"
+          type="button"
+          aria-label="Close dialog"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <form class="enquiry-form" id="enquiry-form" method="dialog">
+        <div class="field-group">
+          <label for="student-name">Full Name *</label>
+          <input
+            id="student-name"
+            name="name"
+            type="text"
+            required
+            placeholder="e.g. Rahul Sharma"
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="student-phone">Phone Number *</label>
+          <input
+            id="student-phone"
+            name="phone"
+            type="tel"
+            required
+            placeholder="e.g. +91 98765 43210"
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="student-email">Email Address</label>
+          <input
+            id="student-email"
+            name="email"
+            type="email"
+            placeholder="e.g. rahul@example.com"
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="course-select">Interested Course / Program</label>
+          <select id="course-select" name="course">
+            <option value="">Select a program</option>
+            <option value="MBBS">MBBS / Medical</option>
+            <option value="BTech">B.E. / B.Tech</option>
+            <option value="MBA">MBA / PGDM</option>
+            <option value="Nursing">B.Sc Nursing &amp; Allied Health</option>
+          </select>
+        </div>
+
+        <button class="cta-pill dialog-submit" type="submit">
+          <span>Submit Admission Enquiry</span>
+        </button>
+
+        <p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

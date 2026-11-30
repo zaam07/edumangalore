@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="160" viewBox="0 0 1440 160" preserveAspectRatio="none">
+    <defs>
+      <!-- Deep Blue Ocean Wave Gradient -->
+      <linearGradient id="waveOceanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0c347d"/>
+        <stop offset="35%" stop-color="#0f3d8e"/>
+        <stop offset="70%" stop-color="#144fa7"/>
+        <stop offset="100%" stop-color="#092862"/>
+      </linearGradient>
+
+      <!-- Wave Highlight / Subtle Glow -->
+      <linearGradient id="waveRidgeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#2a72de" stop-opacity="0.2"/>
+        <stop offset="45%" stop-color="#4086f4" stop-opacity="0.35"/>
+        <stop offset="75%" stop-color="#60a5fa" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#2563eb" stop-opacity="0.2"/>
+      </linearGradient>
+
+      <!-- Vibrant Green Accent Ribbon -->
+      <linearGradient id="greenRibbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+
+      <!-- Wave Clip Path for pure white interior lines -->
+      <clipPath id="oceanWaveClip">
+        <path d="M 0 85 Q 220 80 480 102 T 920 114 Q 1060 98 1160 62 Q 1280 20 1380 18 Q 1420 18 1440 28 L 1440 160 L 0 160 Z"/>
+      </clipPath>
+
+      
+    <g id="mangaloreLandmarks" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Ground / Shoreline Baseline -->
+      <line x1="1025" y1="122" x2="1395" y2="122" stroke-width="1.8"/>
+      <path d="M 1035 127 Q 1180 125 1375 128" stroke-width="1.2" opacity="0.6"/>
+
+      <!-- Far-Left Palm Tree -->
+      <!-- Trunk -->
+      <path d="M 1048 122 Q 1046 110 1047 98 Q 1048 90 1052 82" stroke-width="2.0"/>
+      <!-- Fronds -->
+      <path d="M 1052 82 Q 1042 79 1035 84" stroke-width="1.5"/>
+      <path d="M 1052 82 Q 1043 74 1040 68" stroke-width="1.5"/>
+      <path d="M 1052 82 Q 1051 72 1055 65" stroke-width="1.5"/>
+      <path d="M 1052 82 Q 1060 73 1065 69" stroke-width="1.5"/>
+      <path d="M 1052 82 Q 1064 79 1068 84" stroke-width="1.5"/>
+      <path d="M 1052 82 Q 1059 86 1061 92" stroke-width="1.5"/>
+
+      <!-- Main Left Palm Tree (Taller) -->
+      <!-- Trunk -->
+      <path d="M 1066 122 Q 1063 102 1063 82 Q 1065 64 1067 46" stroke-width="2.4"/>
+      <!-- Fronds -->
+      <path d="M 1067 46 Q 1052 43 1045 52" stroke-width="1.8"/>
+      <path d="M 1067 46 Q 1051 36 1047 27" stroke-width="1.8"/>
+      <path d="M 1067 46 Q 1062 31 1067 21" stroke-width="1.8"/>
+      <path d="M 1067 46 Q 1075 31 1081 25" stroke-width="1.8"/>
+      <path d="M 1067 46 Q 1082 38 1087 47" stroke-width="1.8"/>
+      <path d="M 1067 46 Q 1080 51 1082 61" stroke-width="1.8"/>
+      <path d="M 1067 46 Q 1071 56 1068 64" stroke-width="1.5"/>
+
+      <!-- Mangalore Lighthouse -->
+      <!-- Plinth Seawall Base -->
+      <path d="M 1082 122 L 1086 107 L 1146 107 L 1150 122 Z" stroke-width="2.0"/>
+      <line x1="1085" y1="107" x2="1147" y2="107" stroke-width="2.4"/>
+      <line x1="1084" y1="115" x2="1148" y2="115" stroke-width="1.3" opacity="0.6"/>
+
+      <!-- Conical Tower Shaft -->
+      <path d="M 1107 107 L 1111 34 L 1125 34 L 1129 107 Z" stroke-width="2.0"/>
+      <!-- Daylight Stripes / Bands across Tower -->
+      <line x1="1108.5" y1="87" x2="1127.5" y2="87" stroke-width="1.8"/>
+      <line x1="1109.5" y1="67" x2="1126.5" y2="67" stroke-width="1.8"/>
+      <line x1="1110.5" y1="48" x2="1125.5" y2="48" stroke-width="1.8"/>
+
+      <!-- Base Arched Door -->
+      <path d="M 1116 107 L 1116 97 A 2.5 2.5 0 0 1 1121 97 L 1121 107" stroke-width="1.5"/>
+
+      <!-- Balcony / Gallery Walkway Railing -->
+      <line x1="1106" y1="34" x2="1130" y2="34" stroke-width="2.6"/>
+      <line x1="1107" y1="28" x2="1129" y2="28" stroke-width="1.6"/>
+      <line x1="1108" y1="34" x2="1108" y2="28" stroke-width="1.3"/>
+      <line x1="1113" y1="34" x2="1113" y2="28" stroke-width="1.3"/>
+      <line x1="1118" y1="34" x2="1118" y2="28" stroke-width="1.3"/>
+      <line x1="1123" y1="34" x2="1123" y2="28" stroke-width="1.3"/>
+      <line x1="1128" y1="34" x2="1128" y2="28" stroke-width="1.3"/>
+
+      <!-- Lantern Room Glass Chamber -->
+      <rect x="1111" y="17" width="14" height="11" stroke-width="1.8"/>
+      <line x1="1116" y1="17" x2="1116" y2="28" stroke-width="1.3"/>
+      <line x1="1120" y1="17" x2="1120" y2="28" stroke-width="1.3"/>
+
+      <!-- Domed Copper Cap & Spire Finial -->
+      <path d="M 1110 17 Q 1118 8 1126 17 Z" stroke-width="1.8"/>
+      <line x1="1118" y1="8" x2="1118" y2="2" stroke-width="1.8"/>
+      <circle cx="1118" cy="1.5" r="1.5" fill="currentColor"/>
+
+      <!-- Seagulls in Flight -->
+      <path d="M 1154 39 Q 1158 34 1162 38 Q 1166 34 1170 39" stroke-width="1.6"/>
+      <path d="M 1174 21 Q 1179 15 1184 20 Q 1189 15 1194 21" stroke-width="1.8"/>
+      <path d="M 1188 32 Q 1192 27 1196 31 Q 1200 27 1204 32" stroke-width="1.5"/>
+
+      <!-- Center Small Palm between Lighthouse and Building -->
+      <path d="M 1155 122 Q 1154 110 1156 97" stroke-width="1.8"/>
+      <path d="M 1156 97 Q 1148 94 1143 99" stroke-width="1.4"/>
+      <path d="M 1156 97 Q 1149 89 1147 83" stroke-width="1.4"/>
+      <path d="M 1156 97 Q 1156 88 1158 82" stroke-width="1.4"/>
+      <path d="M 1156 97 Q 1162 89 1167 87" stroke-width="1.4"/>
+      <path d="M 1156 97 Q 1165 96 1168 101" stroke-width="1.4"/>
+
+      <!-- Iconic Mangalore Heritage College Building -->
+      <!-- Left Domed Pavilion -->
+      <rect x="1178" y="80" width="29" height="42" stroke-width="2.0"/>
+      <line x1="1177" y1="100" x2="1208" y2="100" stroke-width="1.6"/>
+      <!-- Ground Floor Arched Door -->
+      <path d="M 1186 122 L 1186 109 A 6 6 0 0 1 1198 109 L 1198 122" stroke-width="1.7"/>
+      <!-- Upper Floor Arched Window -->
+      <path d="M 1188 98 L 1188 88 A 5 5 0 0 1 1198 88 L 1198 98 Z" stroke-width="1.5"/>
+      <!-- Roof Cornice & Pediment -->
+      <line x1="1176" y1="80" x2="1209" y2="80" stroke-width="2.2"/>
+      <path d="M 1179 80 L 1181 72 L 1203 72 L 1206 80" stroke-width="1.5"/>
+      <!-- Dome & Finial -->
+      <path d="M 1181 72 Q 1192 57 1203 72" stroke-width="2.0"/>
+      <line x1="1192" y1="59" x2="1192" y2="52" stroke-width="1.8"/>
+      <circle cx="1192" cy="51" r="1.5" fill="currentColor"/>
+
+      <!-- Center Connecting Colonnade -->
+      <rect x="1207" y="84" width="31" height="38" stroke-width="1.8"/>
+      <line x1="1207" y1="101" x2="1238" y2="101" stroke-width="1.5"/>
+      <line x1="1206" y1="84" x2="1239" y2="84" stroke-width="2.0"/>
+      <!-- Ground 3 Arches -->
+      <path d="M 1210 122 L 1210 110 A 2.5 2.5 0 0 1 1215 110 L 1215 122" stroke-width="1.4"/>
+      <path d="M 1220 122 L 1220 110 A 2.5 2.5 0 0 1 1225 110 L 1225 122" stroke-width="1.4"/>
+      <path d="M 1230 122 L 1230 110 A 2.5 2.5 0 0 1 1235 110 L 1235 122" stroke-width="1.4"/>
+      <!-- Upper Windows -->
+      <rect x="1210" y="89" width="5" height="9" stroke-width="1.3"/>
+      <rect x="1220" y="89" width="5" height="9" stroke-width="1.3"/>
+      <rect x="1230" y="89" width="5" height="9" stroke-width="1.3"/>
+
+      <!-- Right Domed Pavilion -->
+      <rect x="1238" y="80" width="29" height="42" stroke-width="2.0"/>
+      <line x1="1237" y1="100" x2="1268" y2="100" stroke-width="1.6"/>
+      <!-- Ground Floor Arched Door -->
+      <path d="M 1246 122 L 1246 109 A 6 6 0 0 1 1258 109 L 1258 122" stroke-width="1.7"/>
+      <!-- Upper Floor Arched Window -->
+      <path d="M 1248 98 L 1248 88 A 5 5 0 0 1 1258 88 L 1258 98 Z" stroke-width="1.5"/>
+      <!-- Roof Cornice & Pediment -->
+      <line x1="1236" y1="80" x2="1269" y2="80" stroke-width="2.2"/>
+      <path d="M 1239 80 L 1241 72 L 1263 72 L 1266 80" stroke-width="1.5"/>
+      <!-- Dome & Finial -->
+      <path d="M 1241 72 Q 1252 57 1263 72" stroke-width="2.0"/>
+      <line x1="1252" y1="59" x2="1252" y2="52" stroke-width="1.8"/>
+      <circle cx="1252" cy="51" r="1.5" fill="currentColor"/>
+
+      <!-- Perspective Side Wing Receding to Right -->
+      <path d="M 1267 84 L 1305 89 L 1305 122 L 1267 122 Z" stroke-width="1.8"/>
+      <line x1="1267" y1="103" x2="1305" y2="105" stroke-width="1.5"/>
+      <!-- Receding Bays -->
+      <rect x="1271" y="91" width="4.8" height="8" stroke-width="1.3"/>
+      <path d="M 1271 122 L 1271 111 A 2.4 2.4 0 0 1 1275.8 111 L 1275.8 122" stroke-width="1.3"/>
+
+      <rect x="1279" y="92.5" width="4.5" height="7.5" stroke-width="1.2"/>
+      <path d="M 1279 122 L 1279 112 A 2.25 2.25 0 0 1 1283.5 112 L 1283.5 122" stroke-width="1.2"/>
+
+      <rect x="1287" y="94" width="4.2" height="7" stroke-width="1.2"/>
+      <path d="M 1287 122 L 1287 113 A 2.1 2.1 0 0 1 1291.2 113 L 1291.2 122" stroke-width="1.2"/>
+
+      <rect x="1295" y="95.5" width="4.0" height="6.5" stroke-width="1.1"/>
+      <path d="M 1295 122 L 1295 114 A 2.0 2.0 0 0 1 1299 114 L 1299 122" stroke-width="1.1"/>
+
+      <!-- Right Palm Trees (Two Palms) -->
+      <!-- Tall Right Palm -->
+      <path d="M 1318 122 Q 1316 97 1318 73 Q 1319 55 1321 38" stroke-width="2.4"/>
+      <path d="M 1321 38 Q 1306 37 1299 44" stroke-width="1.8"/>
+      <path d="M 1321 38 Q 1305 28 1301 19" stroke-width="1.8"/>
+      <path d="M 1321 38 Q 1315 23 1321 13" stroke-width="1.8"/>
+      <path d="M 1321 38 Q 1329 24 1336 18" stroke-width="1.8"/>
+      <path d="M 1321 38 Q 1336 32 1341 41" stroke-width="1.8"/>
+      <path d="M 1321 38 Q 1333 44 1335 54" stroke-width="1.8"/>
+      <path d="M 1321 38 Q 1325 49 1322 56" stroke-width="1.5"/>
+
+      <!-- Smaller Right Palm -->
+      <path d="M 1333 122 Q 1335 107 1340 92 Q 1344 81 1345 70" stroke-width="2.0"/>
+      <path d="M 1345 70 Q 1335 68 1329 73" stroke-width="1.5"/>
+      <path d="M 1345 70 Q 1336 62 1333 55" stroke-width="1.5"/>
+      <path d="M 1345 70 Q 1343 59 1347 52" stroke-width="1.5"/>
+      <path d="M 1345 70 Q 1353 60 1359 56" stroke-width="1.5"/>
+      <path d="M 1345 70 Q 1358 66 1361 73" stroke-width="1.5"/>
+      <path d="M 1345 70 Q 1353 76 1354 82" stroke-width="1.4"/>
+    </g>
+  
+    </defs>
+
+    <!-- Transparent Sky Background (so it overlays clean white footer) -->
+
+    <!-- Green Accent Ribbon at Top-Left -->
+    <path d="M 0 45 Q 80 50 160 68 Q 100 78 0 72 Z" fill="url(#greenRibbonGrad)"/>
+
+    <!-- Subtle Wave Ambient Glow Ridge underneath -->
+    <path d="M 0 88 Q 240 84 500 106 T 940 116 Q 1080 102 1180 66 Q 1300 24 1400 22 L 1440 32 L 1440 160 L 0 160 Z" fill="url(#waveRidgeGlow)"/>
+
+    <!-- Layer 1: Sky Line Art (Medium Cobalt Blue above wave) -->
+    <use href="#mangaloreLandmarks" stroke="#2563eb" opacity="0.8" transform="translate(-45, 0)"/>
+
+    <!-- Main Ocean Wave Body -->
+    <path d="M 0 85 Q 220 80 480 102 T 920 114 Q 1060 98 1160 62 Q 1280 20 1380 18 Q 1420 18 1440 28 L 1440 160 L 0 160 Z" fill="url(#waveOceanGrad)"/>
+
+    <!-- Layer 2: Inside Wave Line Art (Pure Razor-Sharp White) -->
+    <use href="#mangaloreLandmarks" stroke="#ffffff" clip-path="url(#oceanWaveClip)" transform="translate(-45, 0)"/>
+  </svg>
